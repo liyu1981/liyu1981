@@ -2,7 +2,7 @@
 
 I am software engineer living in Sydney and love making stuff with code.
 
-There are some project from me may be interesting to you
+There are some projects from me may be interesting to you
 * Suwu: https://suwu.liyu1981.xyz, a Tiling OS in webpage best for developing with remote linux machines.
 * Shoufa: https://shoufa.liyu1981.xyz, an ephemeral clipboard with a time limit, a great tool to ad hoc sharing something.
 * Mindx: https://mindx.liyu1981.xyz, making mind map in web browser, local only, no account and no data uploaded.
