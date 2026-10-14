@@ -8,6 +8,7 @@ There are some projects from me may be interesting to you
 * Mindx: https://mindx.liyu1981.xyz, making mind map in web browser, local only, no account and no data uploaded.
 * Sifpress: https://sifpress.liyu1981.xyz, one PHP filem, the whole site, a single-file PHP + React SPA with rewrite-free routing
 * Tabverse: https://tabverse.liyu1981.xyz, the missing workona like chrome tab manager, local operatable and with self-hostable server
+* ReAgent: https://liyu1981.github.io/reagent ReAgent gives you an in-app chat with a conversation tree and a full settings surface — model, prompt, skills, tools and MCP — running entirely in the browser.
 
 <!--
 **liyu1981/liyu1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
