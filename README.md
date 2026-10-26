@@ -9,6 +9,8 @@ There are some projects from me may be interesting to you
 * Sifpress: https://sifpress.liyu1981.xyz, one PHP filem, the whole site, a single-file PHP + React SPA with rewrite-free routing
 * Tabverse: https://tabverse.liyu1981.xyz, the missing workona like chrome tab manager, local operatable and with self-hostable server
 * ReAgent: https://liyu1981.github.io/reagent ReAgent gives you an in-app chat with a conversation tree and a full settings surface — model, prompt, skills, tools and MCP — running entirely in the browser.
+* Tikzard: https://tikzard.liyu1981.xyz, A local-first, offline-first TikZ workbench. Write LaTeX on the left, see the rendered figure on the right — with an AI assistant that can edit, compile, and fix the drawing without leaving the browser.
+* Doory-go: https://github.com/liyu1981/doory-go, doory-go is a faithful rewrite of doory's backend in golang and pack frontend as single binary
 
 <!--
 **liyu1981/liyu1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
