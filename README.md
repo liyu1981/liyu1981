@@ -12,6 +12,7 @@ There are some projects from me may be interesting to you
 * Tikzard: https://tikzard.liyu1981.xyz, A local-first, offline-first TikZ workbench. Write LaTeX on the left, see the rendered figure on the right — with an AI assistant that can edit, compile, and fix the drawing without leaving the browser.
 * Doory-go: https://github.com/liyu1981/doory-go, doory-go is a faithful rewrite of doory's backend in golang and pack frontend as single binary
 * Deploy-usecraftapps: https://github.com/liyu1981/deploy-usecraftapps, a static, self-hosted copy of the web builds of the Craft Apps suite (PhotoCraft, VectorCraft, LightCraft, …), kept up to date from the official GitHub releases and ready to deploy
+* Disktree-TUI: https://github.com/liyu1981/disktree-tui, a terminal re-imagining of disktree: scan a directory, see a nested treemap sized by real disk usage, inspect what is large, mark items, review the full paths, and move them to the system Trash without leaving the terminal.
 
 <!--
 **liyu1981/liyu1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
