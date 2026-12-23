@@ -13,6 +13,7 @@ There are some projects from me may be interesting to you
 * Doory-go: https://github.com/liyu1981/doory-go, doory-go is a faithful rewrite of doory's backend in golang and pack frontend as single binary
 * Deploy-usecraftapps: https://github.com/liyu1981/deploy-usecraftapps, a static, self-hosted copy of the web builds of the Craft Apps suite (PhotoCraft, VectorCraft, LightCraft, …), kept up to date from the official GitHub releases and ready to deploy
 * Disktree-TUI: https://github.com/liyu1981/disktree-tui, a terminal re-imagining of disktree: scan a directory, see a nested treemap sized by real disk usage, inspect what is large, mark items, review the full paths, and move them to the system Trash without leaving the terminal.
+* Atrain: https://github.com/liyu1981/atrain, atrain is an open answer to a simple problem: “show me your talks with the agents that made this code.” It turns local agent histories into a durable, queryable archive — canonical records, immutable zstd shards, Git + Git LFS storage under an open spec — and its tools and viewers let you browse and search those talks instantly, or let an LLM analyze them.
 
 <!--
 **liyu1981/liyu1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
